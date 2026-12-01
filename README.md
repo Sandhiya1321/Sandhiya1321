@@ -12,7 +12,7 @@
 
 ### 👩‍💻 About Me
 
-🎓 Computer Science and Engineering Student  
+🎓 Computer Science and Engineering   
 📚 Passionate about **Java development**, **DSA**, **Frontend technologies** and **frame work-SpringBoot**
 💭 Planning to study Front end in future.  
 ⚡ In my free time I love to read fictional stories(online)
